@@ -47,3 +47,8 @@ android/
 ios/
 *.apk
 *.ipa
+
+# build artifacts
+app.app/
+Payload/
+build.tar.gz

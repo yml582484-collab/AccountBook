@@ -13,7 +13,10 @@
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.yourname.accountbook"
+      "bundleIdentifier": "com.yourname.accountbook",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -33,7 +36,7 @@
       }
     },
     "owner": "lym629",
-    "runtimeVersion": "exposdk:54.0.0",
+    "runtimeVersion": "exposdk:58.0.0",
     "updates": {
       "url": "https://u.expo.dev/928f78e6-44ab-4e94-8aea-c3b99bb22ccf"
     }
